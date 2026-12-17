@@ -11,9 +11,7 @@ l'historique complet des changements. Fonctionne entièrement côté navigateur.
 🔗 **Démo en ligne** : https://ndagua.github.io/gestion-colis/
 💻 **Stack** : HTML5, CSS3, JavaScript, Bootstrap 5, jQuery, DataTables, `localStorage`
 
-<!-- TODO : ajouter une capture d'écran
 ![Capture d'écran](docs/capture.png)
--->
 
 ## 🎯 Fonctionnalités
 
