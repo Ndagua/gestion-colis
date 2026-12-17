@@ -1,73 +1,77 @@
-# Gestion des colis
+# 📦 Gestion des colis
 
-Application web de suivi et de gestion des colis, conçue pour enregistrer les envois, suivre leur statut et garder un historique de progression.
+Application web de suivi de colis : enregistrer un envoi, mettre à jour son statut et conserver
+l'historique complet des changements. Fonctionne entièrement côté navigateur.
 
-## Objectif
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Licence](https://img.shields.io/badge/licence-MIT-green?style=flat-square)
 
-Cette application permet à un utilisateur de :
+🔗 **Démo en ligne** : <!-- TODO : coller le lien GitHub Pages ici -->
+💻 **Stack** : HTML5, CSS3, JavaScript, Bootstrap 5, jQuery, DataTables, `localStorage`
 
-- enregistrer un nouveau colis avec ses informations client,
-- consulter la liste complète des colis,
-- suivre l’état de chaque envoi,
-- mettre à jour le statut selon l’avancement,
-- visualiser l’historique des changements,
-- suivre le nombre de colis par état dans un tableau de bord.
+<!-- TODO : ajouter une capture d'écran
+![Capture d'écran](docs/capture.png)
+-->
 
-## Fonctionnalités
+## 🎯 Fonctionnalités
 
 ### Tableau de bord
-- Nombre de colis livrés,
-- Nombre de colis en transit,
-- Nombre de colis arrivés à destination.
+- Nombre de colis livrés
+- Nombre de colis en transit
+- Nombre de colis arrivés à destination
 
 ### Gestion des colis
-- Ajout d’un colis via un formulaire,
-- génération automatique d’un numéro unique,
-- stockage des données dans le navigateur avec `localStorage`.
+- Ajout d'un colis via un formulaire
+- Génération automatique d'un numéro unique
+- Stockage des données dans le navigateur (`localStorage`)
 
 ### Suivi détaillé
-- consultation des informations d’un colis,
-- affichage du statut actuel,
-- sélection des nouveaux statuts disponibles,
-- enregistrement de l’historique des changements.
+- Consultation des informations d'un colis
+- Affichage du statut actuel
+- Sélection du nouveau statut parmi ceux disponibles
+- Enregistrement de l'historique des changements
 
 ### Statuts pris en charge
-- Enregistré
-- Pris en charge
-- En transit
-- Arrivé à destination
-- Livré
+`Enregistré` → `Pris en charge` → `En transit` → `Arrivé à destination` → `Livré`
 
-## Technologies utilisées
+## ▶️ Utilisation
 
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap 5
-- jQuery
-- DataTables
+1. Ouvrir `index.html` dans un navigateur
+2. Ajouter un colis depuis le formulaire
+3. Consulter la liste et ouvrir le détail d'un colis
+4. Modifier son statut pour suivre l'avancement
 
-## Structure du projet
+Aucun serveur ni base de données n'est nécessaire.
 
-- `index.html` : structure de l’interface utilisateur,
-- `script.js` : logique métier, gestion des données, traitement des statuts,
-- `README.md` : documentation du projet.
+## 🔄 Exemple de flux
 
-## Exemple de flux
+1. L'utilisateur saisit les informations du client et de la commande
+2. Le système génère un numéro unique de colis
+3. Le colis est enregistré avec le statut initial « Enregistré »
+4. Le gestionnaire met à jour le statut au fil du traitement
+5. L'historique permet de consulter tous les changements
 
-1. L’utilisateur entre les informations du client et de la commande.
-2. Le système génère un numéro unique de colis.
-3. Le colis est enregistré avec le statut initial “Enregistré”.
-4. Le gestionnaire met à jour le statut au fur et à mesure du traitement.
-5. L’historique permet de consulter les changements effectués.
+## 🗂 Structure du projet
 
-## Utilisation
+- `index.html` : structure de l'interface
+- `script.js` : logique métier, gestion des données, traitement des statuts
+- `README.md` : documentation
 
-1. Ouvrir le fichier `index.html` dans le navigateur.
-2. Ajouter un colis depuis le formulaire.
-3. Consulter la liste et accéder au détail d’un colis.
-4. Modifier son statut pour suivre son avancée.
+## 🧠 Choix techniques
 
-## Remarque
+- **`localStorage`** : zéro infrastructure, l'application reste testable en ouvrant un fichier HTML.
+- **DataTables** : recherche, tri et pagination sans écrire de code de tableau à la main.
+- **Historique par colis** : chaque changement de statut est ajouté à une liste horodatée plutôt que
+  d'écraser le statut précédent, ce qui rend la progression consultable.
 
-L’application fonctionne entièrement côté client et conserve les données localement dans le navigateur. Cela la rend simple à tester et à utiliser sans base de données ou serveur.
+## ⚠️ Limites connues
+
+- Données stockées dans le navigateur uniquement : elles ne sont pas partagées entre appareils et
+  disparaissent si le cache est vidé.
+- Une évolution naturelle serait une API et une base de données pour un usage multi-utilisateurs.
+
+## 📄 Licence
+
+MIT — voir [LICENSE](LICENSE).
