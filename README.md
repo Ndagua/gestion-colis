@@ -8,7 +8,7 @@ l'historique complet des changements. Fonctionne entièrement côté navigateur.
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Licence](https://img.shields.io/badge/licence-MIT-green?style=flat-square)
 
-🔗 **Démo en ligne** : <!-- TODO : coller le lien GitHub Pages ici -->
+🔗 **Démo en ligne** : https://ndagua.github.io/gestion-colis/
 💻 **Stack** : HTML5, CSS3, JavaScript, Bootstrap 5, jQuery, DataTables, `localStorage`
 
 <!-- TODO : ajouter une capture d'écran
